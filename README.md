@@ -34,3 +34,20 @@ Where:
 * $T_{\text{sat}}$ = Saturation temperature of the fluid ($\text{K}$)
 
 ---
+## Plain surface pool boiling
+
+<p align="center">
+  <img src="plainvf.gif" width="50%">
+  <img src="plaintem.gif" width="45%">
+</p>
+
+The above two animation shows **volume fraction** and **bulk temperature** respectively for plain surface pool boiling.
+
+## Triangular Microfined surface pool boiling
+
+<p align="center">
+  <img src="triavf.gif" width="45%">
+  <img src="triatemp.gif" width="45%">
+</p>
+
+The above two animation shows **volume fraction** and **bulk temperature** respectively for serrated(microfined surface) surface pool boiling.
